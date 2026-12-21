@@ -190,11 +190,9 @@ Source updates may be frequent, but this is a manual frozen snapshot: refresh by
 reviewing a new publisher commit, updating both source pins, auditing schema and
 definitions, and repeating Python/R tests. No automatic update schedule is implied.
 
-Public `datapond.connect('ice-287g')` and `dp_connect('ice-287g')` use the live Datapond catalog. Separately, the build's smoke runner tests the released clients against a temporary localhost registry and this exact artifact.
-
-The retained build smoke scripts use an isolated registry with the same database.
+Public `datapond.connect('ice-287g')` and `dp_connect('ice-287g')` use the live Datapond catalog.
 
 
 ### November 16, 2026 refresh
 
-Refreshed both pinned publisher inputs through the November 10 listing. The schema is unchanged; all source rows and fields are retained with the documented geometry serialization. The build contains 3,257 agreements (2,774 Active, 279 Removed, 204 Superseded) and 2,535 agencies. Exact source equality, 11 integrity checks and five builder unit tests passed. Source pins and the complete per-field missingness record accompany this release.
+Refreshed both pinned publisher inputs through the November 10 listing. The schema is unchanged; all source rows and fields are retained with the documented geometry serialization. The build contains 3,257 agreements (2,774 Active, 279 Removed, 204 Superseded) and 2,535 agencies. Source pins and the complete per-field missingness record accompany this release.
