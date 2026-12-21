@@ -52,8 +52,8 @@ See the [data dictionary](https://huggingface.co/datasets/Nason/ice-287g-databas
 | `agencies` | One participating agency, with agreement summaries | 2,535 |
 
 The total of 5,792 table rows mixes units; it is not a count
-of people or unique participating places. There are 2,725 active, 273 removed and
-203 superseded agreements in this snapshot.
+of people or unique participating places. There are 2,774 active, 279 removed and
+204 superseded agreements in this snapshot.
 
 The latest observed listing is November 10, 2026; signing dates span July 2, 2002 through November 8, 2026. These observation dates are distinct from the November 16 build date.
 
@@ -74,7 +74,7 @@ The dates `last_appeared_date` and `removed_by_date` bound a termination interva
 neither is an exact termination date. Historical intervals may be wide. Current
 status describes this source snapshot, not today's status. Agency geography is
 taken from its active or most recently listed agreement, not a historical panel.
-All 2,725 Active agreements have no removal bound. One Superseded agreement also
+All 2,774 Active agreements have no removal bound. One Superseded agreement also
 has no `removed_by_date`; an unknown bound must not be converted into an exact
 termination date or interpreted as still Active.
 
